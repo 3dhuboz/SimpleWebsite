@@ -118,7 +118,7 @@ const INITIAL_PRODUCTS: Product[] = [
   },
   {
     id: 'p4',
-    name: 'Nick\'s Secret Sauce',
+    name: 'Premium Product D',
     description: 'A sample accessory product for your store.',
     price: 18.00,
     stock: 40,

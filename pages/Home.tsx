@@ -102,11 +102,11 @@ const Home = () => {
                <div className="relative z-10 bg-white p-2 shadow-xl rounded-2xl transform -rotate-2 hover:rotate-0 transition-transform duration-500">
                   <img 
                     src={siteContent.home.founderImage} 
-                    alt="Nick The Founder" 
+                    alt="The Founder" 
                     className="w-full h-[500px] object-cover grayscale hover:grayscale-0 transition-all duration-700 rounded-xl"
                   />
                   <div className="bg-white p-4 text-center rounded-b-xl">
-                     <p className="font-display text-2xl text-native-black uppercase">Nick "The Craft" Keeper</p>
+                     <p className="font-display text-2xl text-native-black uppercase">The Founder</p>
                   </div>
                </div>
             </div>
