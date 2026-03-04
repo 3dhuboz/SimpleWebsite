@@ -1,0 +1,9 @@
+{
+  "name": "My Business",
+  "description": "Sophisticated yet whimsical artisan MYBIZ shop with AI-powered social media management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
